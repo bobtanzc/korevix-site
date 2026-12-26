@@ -967,19 +967,25 @@
   }
 
   function initYandexMetrikaIfConfigured() {
+    if (IS_SINGLEFILE) return;
     var id = String(DATA.siteConfig.yandexMetrikaId || "").trim();
     if (!id || !/^\d+$/.test(id) || window.ym) return;
+    var srcUrl = "https://mc.yandex.ru/metrika/tag.js?id=" + id;
     (function (m, e, t, r, i, k, a) {
       m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
       m[i].l = 1 * new Date();
+      for (var j = 0; j < e.scripts.length; j++) { if (e.scripts[j].src === r) return; }
       k = e.createElement(t); a = e.getElementsByTagName(t)[0];
       k.async = 1; k.src = r; a.parentNode.insertBefore(k, a);
-    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    })(window, document, "script", srcUrl, "ym");
     window.ym(Number(id), "init", {
+      ssr: true,
+      webvisor: true,
       clickmap: true,
-      trackLinks: true,
+      referrer: document.referrer,
+      url: location.href,
       accurateTrackBounce: true,
-      webvisor: true
+      trackLinks: true
     });
   }
 
