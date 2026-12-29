@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Подбор аналогов фольговых резисторов Vishay VSMP / VSR — Korevix</title>
+  <meta name="description" content="Инженерное руководство по замене прецизионных SMD-резисторов Vishay VSMP, VFCP и VSR (±0.5–5 ppm/°C, -55°C…+155°C) на промышленные серии Korevix KRV-RES-006 и KRV-RES-007." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="yandex-verification" content="5b5d0ff94fe25ca4" />
+  <meta name="google-site-verification" content="ELLn2dTMs2mq5PK8h3MLbqz9sD2ZdEHD389uTTeugIg" />
+  <link rel="canonical" href="https://korevixic.com/ru/guides/vishay-vsmp-foil-resistor-alternative.html" />
+  <link rel="alternate" hreflang="en" href="https://korevixic.com/guides/vishay-vsmp-foil-resistor-alternative.html" />
+  <link rel="alternate" hreflang="ru" href="https://korevixic.com/ru/guides/vishay-vsmp-foil-resistor-alternative.html" />
+  <link rel="alternate" hreflang="x-default" href="https://korevixic.com/guides/vishay-vsmp-foil-resistor-alternative.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Korevix" />
+  <meta property="og:url" content="https://korevixic.com/ru/guides/vishay-vsmp-foil-resistor-alternative.html" />
+  <meta property="og:title" content="Подбор аналогов фольговых резисторов Vishay VSMP / VSR" />
+  <meta property="og:description" content="Инженерное руководство по замене прецизионных SMD-резисторов Vishay VSMP, VFCP и VSR (±0.5–5 ppm/°C, -55°C…+155°C) на промышленные серии Korevix KRV-RES-006 и KRV-RES-007." />
+  <meta property="og:image" content="https://korevixic.com/assets/hero-chip.webp" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Подбор аналогов фольговых резисторов Vishay VSMP / VSR", "description": "Инженерное руководство по замене прецизионных SMD-резисторов Vishay VSMP, VFCP и VSR (±0.5–5 ppm/°C, -55°C…+155°C) на промышленные серии Korevix KRV-RES-006 и KRV-RES-007.", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "Korevix Industrial Components"}, "publisher": {"@type": "Organization", "name": "Korevix", "url": "https://korevixic.com"}, "mainEntityOfPage": "https://korevixic.com/ru/guides/vishay-vsmp-foil-resistor-alternative.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://korevixic.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Инженерные гайды", "item": "https://korevixic.com/ru/guides/"}, {"@type": "ListItem", "position": 3, "name": "Подбор аналогов фольговых резисторов Vishay VSMP / VSR", "item": "https://korevixic.com/ru/guides/vishay-vsmp-foil-resistor-alternative.html"}]}]}</script>
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();
+    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(115817606, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/115817606" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+</head>
+<body>
+  <nav class="site-nav nav-solid" aria-label="Primary Navigation">
+    <div class="container nav-inner">
+      <div class="nav-left">
+        <a href="../index.html" class="brand-link">
+          <span class="brand-dot"></span>
+          <span>Korevix</span>
+        </a>
+        <div class="nav-links" style="display:flex;">
+          <a href="../catalog.html" class="nav-link">Продукция</a>
+          <a href="../index.html#applications" class="nav-link">Применение</a>
+          <a href="./index.html" class="nav-link" style="color:#FFFFFF;font-weight:600;">Гайды</a>
+          <a href="../index.html#company" class="nav-link">О нас</a>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switch">
+          <a href="../../guides/vishay-vsmp-foil-resistor-alternative.html" class="lang-btn">EN</a>
+          <a href="./vishay-vsmp-foil-resistor-alternative.html" class="lang-btn is-active">RU</a>
+        </div>
+        <a href="../index.html#contact" class="btn-nav-rfq">Запрос КП</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="guide-hero">
+    <div class="container">
+      <div class="guide-breadcrumb">
+        <a href="../index.html">Главная</a>
+        <span>/</span>
+        <a href="./index.html">Инженерные гайды</a>
+        <span>/</span>
+        <span>Фольговые резисторы</span>
+      </div>
+      <h1>Подбор аналогов фольговых резисторов Vishay VSMP / VSR</h1>
+      <p class="guide-hero-lead">Как разработчикам датчиков давления, измерительных мостов и КИПиА подобрать совместимый аналог с ТКС ±0.5–5 ppm/°C без переразводки платы и ожидания 20 недель.</p>
+      <div class="guide-meta-row"><span class="guide-meta-pill">ТКС ±0.5–5 ppm/°C</span><span class="guide-meta-pill">-55°C … +155°C</span><span class="guide-meta-pill">Безындуктивная фольга</span><span class="guide-meta-pill">Образцы 10–50 шт.</span></div>
+    </div>
+  </header>
+
+  <main class="guide-article-wrap">
+    <h2>Почему в прецизионных трактах нельзя просто перейти на обычную тонкую плёнку</h2>
+    <p>В промышленных преобразователях давления, тензомостах и эталонных делителях дрейф номинала в диапазоне температур от -40°C до +125°C определяет суммарную погрешность прибора. Обычные тонкоплёночные резисторы имеют ТКС ±25…±50 ppm/°C, тогда как металлофольговые серии удерживают ±0.5–5 ppm/°C, минимальный токовый шум и практически нулевую паразитную индуктивность.</p>
+    <ul><li>Стабильность плеч измерительного моста при перепадах уличной и шкафной температуры.</li><li>Низкая термо-ЭДС — критично для микровольтовых сигналов термопар и датчиков.</li><li>Отсутствие индуктивного выброса в трактах 16–24-разрядных АЦП.</li></ul>
+    <h2>Таблица проверенных аналогов Korevix</h2>
+    <p>Серии Korevix ниже соответствуют промышленным требованиям для замены линеек Vishay VSMP, VFCP, VSR и Alpha MP. Все партии поставляются с заводскими кодами партий (Lot Code) и выходным LCR-контролем.</p>
+    <div class="guide-table-wrap"><table class="guide-table"><thead><tr><th>Серия Korevix</th><th>Наименование</th><th>Зарубежный аналог</th><th>Корпус и темп.</th><th>Ключевые параметры</th></tr></thead><tbody><tr><td class="guide-pn">KRV-RES-006</td><td>Прецизионный металлофольговый SMD-резистор</td><td>Vishay VSMP (Z-Foil) / VFCP</td><td>SMD · -55°C ~ +155°C</td><td>Сверхнизкий ТКС (±0.5–5 ppm/°C), безындуктивный</td></tr><tr><td class="guide-pn">KRV-RES-007</td><td>Промышленный ультрапрецизионный фольговый резистор</td><td>Vishay VSMP / VSR / Alpha MP</td><td>SMD · -55°C ~ +155°C</td><td>Высокая долговременная стабильность, низкий шум</td></tr></tbody></table></div>
+    <h2>Чек-лист инженерной квалификации на образцах (10–50 шт.)</h2>
+    <p>Перед постановкой второго поставщика в серийный BOM рекомендуется выполнить четыре базовые проверки:</p>
+    <ul><li>Проверить совместимость посадочного места (0603 / 0805 / 1206 / 2010 / 2512) и профиля оплавления.</li><li>Измерить исходный допуск и температурный дрейф в рабочей климатической камере.</li><li>Подтвердить допустимое рабочее напряжение и кривую снижения мощности выше +70°C.</li><li>Зафиксировать Lot Code и герметичность ESD/MSL упаковки перед утверждением в КД.</li></ul>
+
+    <section class="guide-cta-box">
+      <h3>Нужен подбор аналогов VSMP / VSR за 24 часа?</h3>
+      <p>Пришлите 2–5 конкретных номиналов (сопротивление, допуск, ТКС, типоразмер) — направим таблицу соответствия и наличие инженерных образцов 10–50 шт. в течение 24 часов.</p>
+      <div class="guide-cta-actions">
+        <a href="mailto:sales@korevixic.com?subject=Korevix Запрос аналогов — VSMP" class="btn-hook-gold">Запросить подбор за 24 ч и образцы</a>
+          <a href="https://wa.me/8613522942258" target="_blank" rel="noopener" class="btn-sm-wa" style="padding:11px 18px;font-size:0.9rem;border-radius:8px;" onclick="if(window.ym)ym(115817606,'reachGoal','open_whatsapp',{source:'guide'});">WhatsApp: +86 135 2294 2258</a>
+        <a href="../catalog.html?q=VSMP" class="btn-guide-ghost">Смотреть аналоги VSMP в каталоге →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Korevix поставляет промышленные электронные компоненты исключительно для гражданской инфраструктуры, энергетики, КИПиА и коммерческой контрактной сборки (EMS).</p>
+      <p class="footer-privacy">Конфиденциальность и статистика: сайт использует обезличенную аналитику посещаемости (Яндекс.Метрика); персональные данные не собираются без вашего прямого обращения (152-ФЗ).</p>
+      <div class="footer-bottom">
+        <span>© 2026 Korevix Industrial Components · sales@korevixic.com · WhatsApp: +86 135 2294 2258</span>
+        <a href="../../guides/vishay-vsmp-foil-resistor-alternative.html" class="footer-lang-link">English Version (/)</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Промышленные АЦП AD7606 / AD7656 и генераторы ТКХО для РЗА и анализаторов сети — Korevix</title>
+  <meta name="description" content="Подбор промышленных аналогов многоканальных синхронных АЦП AD7606 / AD7656 (KRV-IC-005, KRV-IC-007) и термокомпенсированных генераторов Epson / NDK (KRV-OSC-035, KRV-OSC-036) для РЗА и учёта." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="yandex-verification" content="5b5d0ff94fe25ca4" />
+  <meta name="google-site-verification" content="ELLn2dTMs2mq5PK8h3MLbqz9sD2ZdEHD389uTTeugIg" />
+  <link rel="canonical" href="https://korevixic.com/ru/guides/ad7606-industrial-adc-tcxo-metering-guide.html" />
+  <link rel="alternate" hreflang="en" href="https://korevixic.com/guides/ad7606-industrial-adc-tcxo-metering-guide.html" />
+  <link rel="alternate" hreflang="ru" href="https://korevixic.com/ru/guides/ad7606-industrial-adc-tcxo-metering-guide.html" />
+  <link rel="alternate" hreflang="x-default" href="https://korevixic.com/guides/ad7606-industrial-adc-tcxo-metering-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Korevix" />
+  <meta property="og:url" content="https://korevixic.com/ru/guides/ad7606-industrial-adc-tcxo-metering-guide.html" />
+  <meta property="og:title" content="Промышленные АЦП AD7606 / AD7656 и генераторы ТКХО для РЗА и анализаторов сети" />
+  <meta property="og:description" content="Подбор промышленных аналогов многоканальных синхронных АЦП AD7606 / AD7656 (KRV-IC-005, KRV-IC-007) и термокомпенсированных генераторов Epson / NDK (KRV-OSC-035, KRV-OSC-036) для РЗА и учёта." />
+  <meta property="og:image" content="https://korevixic.com/assets/hero-chip.webp" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Промышленные АЦП AD7606 / AD7656 и генераторы ТКХО для РЗА и анализаторов сети", "description": "Подбор промышленных аналогов многоканальных синхронных АЦП AD7606 / AD7656 (KRV-IC-005, KRV-IC-007) и термокомпенсированных генераторов Epson / NDK (KRV-OSC-035, KRV-OSC-036) для РЗА и учёта.", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "Korevix Industrial Components"}, "publisher": {"@type": "Organization", "name": "Korevix", "url": "https://korevixic.com"}, "mainEntityOfPage": "https://korevixic.com/ru/guides/ad7606-industrial-adc-tcxo-metering-guide.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://korevixic.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Инженерные гайды", "item": "https://korevixic.com/ru/guides/"}, {"@type": "ListItem", "position": 3, "name": "Промышленные АЦП AD7606 / AD7656 и генераторы ТКХО для РЗА и анализаторов сети", "item": "https://korevixic.com/ru/guides/ad7606-industrial-adc-tcxo-metering-guide.html"}]}]}</script>
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();
+    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(115817606, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/115817606" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+</head>
+<body>
+  <nav class="site-nav nav-solid" aria-label="Primary Navigation">
+    <div class="container nav-inner">
+      <div class="nav-left">
+        <a href="../index.html" class="brand-link">
+          <span class="brand-dot"></span>
+          <span>Korevix</span>
+        </a>
+        <div class="nav-links" style="display:flex;">
+          <a href="../catalog.html" class="nav-link">Продукция</a>
+          <a href="../index.html#applications" class="nav-link">Применение</a>
+          <a href="./index.html" class="nav-link" style="color:#FFFFFF;font-weight:600;">Гайды</a>
+          <a href="../index.html#company" class="nav-link">О нас</a>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switch">
+          <a href="../../guides/ad7606-industrial-adc-tcxo-metering-guide.html" class="lang-btn">EN</a>
+          <a href="./ad7606-industrial-adc-tcxo-metering-guide.html" class="lang-btn is-active">RU</a>
+        </div>
+        <a href="../index.html#contact" class="btn-nav-rfq">Запрос КП</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="guide-hero">
+    <div class="container">
+      <div class="guide-breadcrumb">
+        <a href="../index.html">Главная</a>
+        <span>/</span>
+        <a href="./index.html">Инженерные гайды</a>
+        <span>/</span>
+        <span>РЗА и учёт энергии</span>
+      </div>
+      <h1>Промышленные АЦП AD7606 / AD7656 и генераторы ТКХО для РЗА и анализаторов сети</h1>
+      <p class="guide-hero-lead">Квалификация многоканальных АЦП с одновременной выборкой и прецизионных генераторов ТКХО ±0.5–2.5 ppm для терминалов РЗА, анализаторов качества электроэнергии и умных счётчиков.</p>
+      <div class="guide-meta-row"><span class="guide-meta-pill">Аналоги AD7606 / AD7656</span><span class="guide-meta-pill">8 / 6 синхр. каналов</span><span class="guide-meta-pill">ТКХО ±0.5–2.5 ppm</span><span class="guide-meta-pill">-40°C … +125°C</span></div>
+    </div>
+  </header>
+
+  <main class="guide-article-wrap">
+    <h2>Требования к измерительному тракту РЗА и анализаторов качества сети</h2>
+    <p>Терминалы релейной защиты, регуляторы реактивной мощности и трёхфазные анализаторы сети требуют строго синхронной выборки по фазам тока и напряжения для точного расчёта углов и гармоник в аварийных режимах. В связке со стабильным генератором ТКХО обеспечивается точность тактирования в диапазоне от -40°C до +105°C.</p>
+    <ul><li>8-канальный сбор данных с однополярным питанием 5 В (класс AD7606) для трёхфазных сетей и нейтрали.</li><li>6-канальный сбор с биполярным питанием (класс AD7656) для промышленных приводов и КИПиА.</li><li>Стабильность частоты ТКХО ±0.5–2.5 ppm исключает уход фазы при анализе гармоник.</li></ul>
+    <h2>Таблица аналогов АЦП и ТКХО Korevix</h2>
+    <p>Все микросхемы и генераторы поставляются с заводских линий с кодами партий (Lot Code) и влагозащитной ESD/MSL упаковкой.</p>
+    <div class="guide-table-wrap"><table class="guide-table"><thead><tr><th>Серия Korevix</th><th>Наименование</th><th>Зарубежный аналог</th><th>Температура</th><th>Ключевые параметры</th></tr></thead><tbody><tr><td class="guide-pn">KRV-IC-005</td><td>Прецизионный многоканальный АЦП с синхронной выборкой</td><td>AD7606</td><td>-40°C ~ +125°C</td><td>8 каналов, питание 4.75–5.25 В, промышленное исполнение</td></tr><tr><td class="guide-pn">KRV-IC-007</td><td>Прецизионный многоканальный АЦП с синхронной выборкой</td><td>AD7656</td><td>-40°C ~ +125°C</td><td>6 каналов, питание ±15 В и 5 В, промышленное исполнение</td></tr><tr><td class="guide-pn">KRV-OSC-035 / 036</td><td>Термокомпенсированный кварцевый генератор (ТКХО)</td><td>Epson TG3225/5032 / NDK NT / Rakon</td><td>-40°C ~ +85°C / +105°C</td><td>Стабильность ±0.5–2.5 ppm, вибростойкий</td></tr></tbody></table></div>
+    <h2>Порядок проверки на инженерных образцах</h2>
+    <p>Для быстрой квалификации на существующей плате без переделки ПО:</p>
+    <ul><li>Проверьте цоколёвку, тайминги SPI/параллельного интерфейса и точность ИОН на образцах 2–10 шт.</li><li>Оцените ENOB, SNR и межканальную фазовую погрешность на частотах 50/60 Гц и гармониках.</li><li>Подтвердите стабильность частоты ТКХО при холодном пуске (-40°C) и нагреве (+85°C/+105°C).</li></ul>
+
+    <section class="guide-cta-box">
+      <h3>Нужен второй источник для AD7606, AD7656 или генераторов ТКХО?</h3>
+      <p>Пришлите корпус, номинал частоты или требуемые параметры — за 24 часа направим спецификации и условия поставки образцов.</p>
+      <div class="guide-cta-actions">
+        <a href="mailto:sales@korevixic.com?subject=Korevix Запрос аналогов — AD7606" class="btn-hook-gold">Запросить подбор за 24 ч и образцы</a>
+          <a href="https://wa.me/8613522942258" target="_blank" rel="noopener" class="btn-sm-wa" style="padding:11px 18px;font-size:0.9rem;border-radius:8px;" onclick="if(window.ym)ym(115817606,'reachGoal','open_whatsapp',{source:'guide'});">WhatsApp: +86 135 2294 2258</a>
+        <a href="../catalog.html?q=AD7606" class="btn-guide-ghost">Смотреть аналоги AD7606 в каталоге →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Korevix поставляет промышленные электронные компоненты исключительно для гражданской инфраструктуры, энергетики, КИПиА и коммерческой контрактной сборки (EMS).</p>
+      <p class="footer-privacy">Конфиденциальность и статистика: сайт использует обезличенную аналитику посещаемости (Яндекс.Метрика); персональные данные не собираются без вашего прямого обращения (152-ФЗ).</p>
+      <div class="footer-bottom">
+        <span>© 2026 Korevix Industrial Components · sales@korevixic.com · WhatsApp: +86 135 2294 2258</span>
+        <a href="../../guides/ad7606-industrial-adc-tcxo-metering-guide.html" class="footer-lang-link">English Version (/)</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

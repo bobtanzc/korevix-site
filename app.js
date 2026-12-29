@@ -380,11 +380,21 @@
     var dict = t().contact;
     var cfg = DATA.siteConfig;
     var emailEl = document.getElementById("contactEmailVal");
+    var waEl = document.getElementById("contactWaVal");
     var tgEl = document.getElementById("contactTgVal");
     var qrIdEl = document.getElementById("contactWechatId");
     var qrWrap = document.getElementById("wechatQrSlot");
     if (emailEl) emailEl.textContent = cfg.email;
     syncMailtoLinks();
+    if (waEl && cfg.whatsappDisplay) {
+      waEl.textContent = cfg.whatsappDisplay;
+      if (waEl.tagName === "A" && cfg.whatsappUrl) waEl.setAttribute("href", cfg.whatsappUrl);
+    }
+    if (cfg.whatsappUrl) {
+      document.querySelectorAll("[data-open-whatsapp]").forEach(function (el) {
+        if (el.tagName === "A") el.setAttribute("href", cfg.whatsappUrl);
+      });
+    }
     if (tgEl) tgEl.textContent = cfg.telegramHandle;
     if (qrIdEl) qrIdEl.textContent = cfg.telegramUrl ? cfg.telegramUrl.replace(/^https?:\/\//, "") : cfg.telegramHandle;
     if (qrWrap) {
@@ -538,6 +548,19 @@
     return "";
   }
 
+  function getProductImg(p) {
+    if (p && p.subcatId) {
+      return assetUrl("assets/sub-" + p.subcatId + ".webp");
+    }
+    return getCatImg(p ? p.categoryId : "");
+  }
+
+  function getDatasheetHref(p) {
+    if (!p) return "";
+    var rel = p.datasheetUrl || ("datasheets/" + p.partNumber + ".pdf");
+    return BASE + "/" + String(rel).replace(/^\.?\//, "");
+  }
+
   function getCrossRefDisplay(p) {
     return (state.lang === "ru" && p.crossRefRu) ? p.crossRefRu : p.crossRef;
   }
@@ -635,7 +658,8 @@
     if (tbody) {
       tbody.innerHTML = pageItems.map(function (p) {
         var loc = p[state.lang];
-        var thumb = getCatImg(p.categoryId);
+        var thumb = getProductImg(p);
+        var pdfHref = getDatasheetHref(p);
         var badgeCls = p.supplyType === "proprietary" ? "badge-proprietary" : "badge-xref";
         var xrefTxt = getCrossRefDisplay(p);
         return (
@@ -651,6 +675,7 @@
             '<td><span class="' + badgeCls + '">' + escapeHtml(xrefTxt) + '</span></td>' +
             '<td><div class="td-actions">' +
               '<button type="button" class="btn-sm-primary" data-open-spec="' + escapeHtml(p.id) + '">' + escapeHtml(dict.btnSpecs) + '</button>' +
+              '<a class="btn-sm-pdf" href="' + escapeHtml(pdfHref) + '" target="_blank" rel="noopener" data-pdf-dl="' + escapeHtml(p.partNumber) + '">' + escapeHtml(dict.btnPdf || "PDF") + '</a>' +
               '<button type="button" class="btn-sm-outline" data-copy-pn="' + escapeHtml(p.partNumber) + '">' + escapeHtml(dict.btnCopy) + '</button>' +
             '</div></td>' +
           '</tr>'
@@ -661,7 +686,8 @@
     if (cardsWrap) {
       cardsWrap.innerHTML = pageItems.map(function (p) {
         var loc = p[state.lang];
-        var thumb = getCatImg(p.categoryId);
+        var thumb = getProductImg(p);
+        var pdfHref = getDatasheetHref(p);
         var xrefTxt = getCrossRefDisplay(p);
         return (
           '<article class="prod-card">' +
@@ -680,6 +706,7 @@
             '</div>' +
             '<div class="prod-card-actions">' +
               '<button type="button" class="btn-sm-primary" data-open-spec="' + escapeHtml(p.id) + '">' + escapeHtml(dict.btnSpecs) + '</button>' +
+              '<a class="btn-sm-pdf" href="' + escapeHtml(pdfHref) + '" target="_blank" rel="noopener" data-pdf-dl="' + escapeHtml(p.partNumber) + '">' + escapeHtml(dict.btnPdf || "PDF") + '</a>' +
               '<button type="button" class="btn-sm-outline" data-copy-pn="' + escapeHtml(p.partNumber) + '">' + escapeHtml(dict.btnCopy) + '</button>' +
             '</div>' +
           '</article>'
@@ -714,13 +741,18 @@
 
     var xrefBadgeCls = p.supplyType === "proprietary" ? "badge-proprietary" : "badge-xref";
     var xrefTxt = getCrossRefDisplay(p);
+    var thumb = getProductImg(p);
+    var pdfHref = getDatasheetHref(p);
 
     body.innerHTML =
       '<div class="drawer-head">' +
-        '<div>' +
-          '<div class="section-tag" style="margin-bottom:4px;">' + escapeHtml(dict.eyebrow) + ' · ' + escapeHtml(loc.subcat || p.categoryId) + '</div>' +
-          '<h3 style="font-family:var(--mono);font-size:1.18rem;color:var(--navy);">' + escapeHtml(p.partNumber) + '</h3>' +
-          '<div style="color:var(--text-muted);font-size:0.86rem;margin-top:2px;">' + escapeHtml(loc.name) + '</div>' +
+        '<div class="drawer-head-left">' +
+          '<img class="drawer-head-thumb" src="' + escapeHtml(thumb) + '" alt="' + escapeHtml(p.partNumber) + '">' +
+          '<div>' +
+            '<div class="section-tag" style="margin-bottom:4px;">' + escapeHtml(dict.eyebrow) + ' · ' + escapeHtml(loc.subcat || p.categoryId) + '</div>' +
+            '<h3 style="font-family:var(--mono);font-size:1.18rem;color:var(--navy);">' + escapeHtml(p.partNumber) + '</h3>' +
+            '<div style="color:var(--text-muted);font-size:0.86rem;margin-top:2px;">' + escapeHtml(loc.name) + '</div>' +
+          '</div>' +
         '</div>' +
         '<button type="button" class="close-x" id="closeDrawerBtn" aria-label="Close">×</button>' +
       '</div>' +
@@ -743,9 +775,9 @@
         '</tbody></table>' +
       '</div>' +
       '<div class="drawer-footer-actions">' +
+        '<a class="btn-full-pdf" href="' + escapeHtml(pdfHref) + '" target="_blank" rel="noopener" data-pdf-dl="' + escapeHtml(p.partNumber) + '">' + escapeHtml(dict.datasheetBtn) + '</a>' +
         '<button type="button" class="btn-full-steel" id="drawerCopyPnBtn">' + escapeHtml(dict.copyBtn) + '</button>' +
         '<button type="button" class="btn-full-navy" id="drawerGoRfqBtn">' + escapeHtml(dict.rfqBtn) + '</button>' +
-        '<button type="button" class="doc-status-btn" style="width:100%;padding:10px;" disabled>' + escapeHtml(dict.datasheetBtn) + '</button>' +
       '</div>';
 
     document.getElementById("specDrawer").classList.add("is-open");
@@ -1107,6 +1139,23 @@
       if (e.target.closest("[data-copy-email]")) {
         trackEvent("copy_email", { lang: state.lang });
         copyText(DATA.siteConfig.email);
+        return;
+      }
+
+      var pdfLink = e.target.closest("[data-pdf-dl]");
+      if (pdfLink) {
+        trackEvent("datasheet_download", { partNumber: pdfLink.getAttribute("data-pdf-dl") || "", lang: state.lang });
+        return;
+      }
+
+      if (e.target.closest("[data-open-whatsapp]")) {
+        trackEvent("open_whatsapp", { lang: state.lang });
+        var waEl = e.target.closest("[data-open-whatsapp]");
+        if (waEl.tagName !== "A") {
+          var waCfg = DATA.siteConfig;
+          if (waCfg.whatsappUrl) window.open(waCfg.whatsappUrl, "_blank", "noopener");
+          else if (waCfg.whatsappDisplay) copyText(waCfg.whatsappDisplay);
+        }
         return;
       }
 

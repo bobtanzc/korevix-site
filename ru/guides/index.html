@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Инженерные гайды по подбору промышленных аналогов ЭКБ — Korevix</title>
+  <meta name="description" content="Технические руководства по замене Vishay VSMP/WSLP/RCA, полимерного тантала Kemet T520/T521 125В, дросселей Würth WE-CMB и АЦП AD7606." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="yandex-verification" content="5b5d0ff94fe25ca4" />
+  <meta name="google-site-verification" content="ELLn2dTMs2mq5PK8h3MLbqz9sD2ZdEHD389uTTeugIg" />
+  <link rel="canonical" href="https://korevixic.com/ru/guides/" />
+  <link rel="alternate" hreflang="en" href="https://korevixic.com/guides/" />
+  <link rel="alternate" hreflang="ru" href="https://korevixic.com/ru/guides/" />
+  <link rel="alternate" hreflang="x-default" href="https://korevixic.com/guides/" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();
+    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(115817606, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/115817606" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+</head>
+<body>
+  <nav class="site-nav nav-solid" aria-label="Primary Navigation">
+    <div class="container nav-inner">
+      <div class="nav-left">
+        <a href="../index.html" class="brand-link">
+          <span class="brand-dot"></span>
+          <span>Korevix</span>
+        </a>
+        <div class="nav-links" style="display:flex;">
+          <a href="../catalog.html" class="nav-link">Продукция</a>
+          <a href="../index.html#applications" class="nav-link">Применение</a>
+          <a href="./index.html" class="nav-link" style="color:#FFFFFF;font-weight:600;">Гайды</a>
+          <a href="../index.html#company" class="nav-link">О нас</a>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switch">
+          <a href="../../guides/index.html" class="lang-btn">EN</a>
+          <a href="./index.html" class="lang-btn is-active">RU</a>
+        </div>
+        <a href="../index.html#contact" class="btn-nav-rfq">Запрос КП</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="guide-hero">
+    <div class="container">
+      <div class="guide-breadcrumb">
+        <a href="../index.html">Главная</a>
+        <span>/</span>
+        <span>Инженерные гайды</span>
+      </div>
+      <h1>Инженерные гайды по подбору промышленных аналогов</h1>
+      <p class="guide-hero-lead">Практические справочники для инженеров и закупщиков по квалификации вторых источников прецизионных резисторов, тантала 125В, силовых дросселей, АЦП и ТКХО.</p>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="guides-grid">
+        <a href="./vishay-vsmp-foil-resistor-alternative.html" class="guide-card">
+          <span class="guide-tag">Фольговые резисторы</span>
+          <h3>Подбор аналогов фольговых резисторов Vishay VSMP / VSR</h3>
+          <p>Как разработчикам датчиков давления, измерительных мостов и КИПиА подобрать совместимый аналог с ТКС ±0.5–5 ppm/°C без переразводки платы и ожидания 20 недель.</p>
+          <div class="guide-card-foot"><span>KRV-RES-006 · KRV-RES-007</span><span>Читать гайд →</span></div>
+        </a>
+        <a href="./anti-sulfur-resistors-harsh-environments.html" class="guide-card">
+          <span class="guide-tag">Нефтегаз · 230°C / H₂S</span>
+          <h3>Антисульфидные и высокотемпературные резисторы 230°C для ТЭК и подстанций</h3>
+          <p>Почему обычные толстоплёночные SMD-резисторы уходят в обрыв на объектах ТЭК, подстанциях и в жарких шкафах — и как антисульфидные серии до 230°C устраняют отказы в эксплуатации.</p>
+          <div class="guide-card-foot"><span>KRV-RES-021 / 022 · KRV-RES-023</span><span>Читать гайд →</span></div>
+        </a>
+        <a href="./vishay-wslp-current-sense-shunt-guide.html" class="guide-card">
+          <span class="guide-tag">ИБП и инверторы · Шунты</span>
+          <h3>Токоизмерительные шунты Vishay WSLP / ISA для ИБП, инверторов и счётчиков</h3>
+          <p>Практические правила выбора и разводки миллиомных токовых шунтов из металлического сплава для силовых ИБП, солнечных и частотных инверторов, зарядных устройств и приборов учёта.</p>
+          <div class="guide-card-foot"><span>KRV-RES-090 · KRV-RES-091</span><span>Читать гайд →</span></div>
+        </a>
+        <a href="./kemet-t520-t521-125v-polymer-tantalum-guide.html" class="guide-card">
+          <span class="guide-tag">Тантал 125В · ЭМС</span>
+          <h3>Полимерный тантал до 125В (Kemet T520/T521) и дроссели Würth WE-CMB</h3>
+          <p>Как закрыть дефицит и сроки поставки 16–26 недель по высоковольтному полимерному танталу с низким ESR и силовым синфазным ЭМС-дросселям.</p>
+          <div class="guide-card-foot"><span>KRV-CAP-007 / 008 · KRV-CAP-009</span><span>Читать гайд →</span></div>
+        </a>
+        <a href="./ad7606-industrial-adc-tcxo-metering-guide.html" class="guide-card">
+          <span class="guide-tag">РЗА и учёт энергии</span>
+          <h3>Промышленные АЦП AD7606 / AD7656 и генераторы ТКХО для РЗА и анализаторов сети</h3>
+          <p>Квалификация многоканальных АЦП с одновременной выборкой и прецизионных генераторов ТКХО ±0.5–2.5 ppm для терминалов РЗА, анализаторов качества электроэнергии и умных счётчиков.</p>
+          <div class="guide-card-foot"><span>KRV-IC-005 · KRV-IC-007</span><span>Читать гайд →</span></div>
+        </a>
+      </div>
+
+      <section class="guide-cta-box" style="margin-top:40px;">
+        <h3>Есть проблемная позиция в BOM с долгим сроком поставки?</h3>
+        <p>Отправьте 2–5 зарубежных или российских позиций на sales@korevixic.com — в течение 24 часов подготовим карту аналогов и наличие инженерных образцов 10–50 шт.</p>
+        <div class="guide-cta-actions">
+          <a href="mailto:sales@korevixic.com?subject=Korevix%2024h%20Cross-Ref%20%26%20Sample%20Request" class="btn-hook-gold">Запросить подбор за 24 ч →</a>
+          <a href="https://wa.me/8613522942258" target="_blank" rel="noopener" class="btn-sm-wa" style="padding:11px 18px;font-size:0.9rem;border-radius:8px;" onclick="if(window.ym)ym(115817606,'reachGoal','open_whatsapp',{source:'guide'});">WhatsApp: +86 135 2294 2258</a>
+          <a href="../catalog.html" class="btn-guide-ghost">Открыть полный каталог (1 342 серий)</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Korevix поставляет промышленные электронные компоненты исключительно для гражданской инфраструктуры, энергетики, КИПиА и коммерческой контрактной сборки (EMS).</p>
+      <p class="footer-privacy">Конфиденциальность и статистика: сайт использует обезличенную аналитику посещаемости (Яндекс.Метрика); персональные данные не собираются без вашего прямого обращения (152-ФЗ).</p>
+      <div class="footer-bottom">
+        <span>© 2026 Korevix Industrial Components · sales@korevixic.com · WhatsApp: +86 135 2294 2258</span>
+        <a href="../../guides/index.html" class="footer-lang-link">English Version (/)</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
