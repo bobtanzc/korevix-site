@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Industrial Inverter &amp; Power BOM Second-Source Guide: Gate Drivers, Digital Isolators &amp; Lot-Code QC — Korevix</title>
+  <meta name="description" content="Practical second-source qualification guide for industrial inverters, UPS, and PLC boards: IR2110/IR2136 gate drivers, ADuM1400/1401/1402 digital isolators, ADM2682/ADM3053 isolated RS-485/CAN, anti-sulfur/shunt resistors, open PDF datasheets, and Lot-Code incoming QC." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="yandex-verification" content="5b5d0ff94fe25ca4" />
+  <meta name="google-site-verification" content="ELLn2dTMs2mq5PK8h3MLbqz9sD2ZdEHD389uTTeugIg" />
+  <link rel="canonical" href="https://korevixic.com/guides/industrial-power-second-source-bom-qualification-guide.html" />
+  <link rel="alternate" hreflang="en" href="https://korevixic.com/guides/industrial-power-second-source-bom-qualification-guide.html" />
+  <link rel="alternate" hreflang="ru" href="https://korevixic.com/ru/guides/industrial-power-second-source-bom-qualification-guide.html" />
+  <link rel="alternate" hreflang="x-default" href="https://korevixic.com/guides/industrial-power-second-source-bom-qualification-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Korevix" />
+  <meta property="og:url" content="https://korevixic.com/guides/industrial-power-second-source-bom-qualification-guide.html" />
+  <meta property="og:title" content="Industrial Inverter &amp; Power BOM Second-Source Guide: Gate Drivers, Digital Isolators &amp; Lot-Code QC" />
+  <meta property="og:description" content="Qualifying IR2110/IR2136 gate drivers, ADuM1400–1402 isolators, ADM2682/ADM3053 transceivers, and harsh-environment passives with open PDF datasheets and Lot-Code QC." />
+  <meta property="og:image" content="https://korevixic.com/assets/cat-power-ic.webp" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Industrial Inverter & Power BOM Second-Source Guide: Gate Drivers, Digital Isolators & Lot-Code QC", "description": "Practical second-source qualification guide for industrial inverters, UPS, and PLC boards covering IR2110/IR2136 drivers, ADuM1400/1401/1402 isolators, ADM2682/ADM3053 transceivers, open PDF datasheets, and Lot-Code QC.", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "author": {"@type": "Organization", "name": "Korevix Industrial Components"}, "publisher": {"@type": "Organization", "name": "Korevix", "url": "https://korevixic.com"}, "mainEntityOfPage": "https://korevixic.com/guides/industrial-power-second-source-bom-qualification-guide.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://korevixic.com/"}, {"@type": "ListItem", "position": 2, "name": "Engineering Guides", "item": "https://korevixic.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Industrial Power BOM Second-Source & Lot-Code QC Guide", "item": "https://korevixic.com/guides/industrial-power-second-source-bom-qualification-guide.html"}]}]}</script>
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();
+    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(115817606, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/115817606" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+</head>
+<body>
+  <nav class="site-nav nav-solid" aria-label="Primary Navigation">
+    <div class="container nav-inner">
+      <div class="nav-left">
+        <a href="../index.html" class="brand-link">
+          <span class="brand-dot"></span>
+          <span>Korevix</span>
+        </a>
+        <div class="nav-links" style="display:flex;">
+          <a href="../catalog.html" class="nav-link">Products</a>
+          <a href="../index.html#applications" class="nav-link">Applications</a>
+          <a href="./index.html" class="nav-link" style="color:#FFFFFF;font-weight:600;">Guides</a>
+          <a href="../index.html#company" class="nav-link">Company</a>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switch">
+          <a href="./industrial-power-second-source-bom-qualification-guide.html" class="lang-btn is-active">EN</a>
+          <a href="../ru/guides/industrial-power-second-source-bom-qualification-guide.html" class="lang-btn">RU</a>
+        </div>
+        <a href="../index.html#contact" class="btn-nav-rfq">Send RFQ</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="guide-hero">
+    <div class="container">
+      <div class="guide-breadcrumb">
+        <a href="../index.html">Home</a>
+        <span>/</span>
+        <a href="./index.html">Engineering Guides</a>
+        <span>/</span>
+        <span>Gate Drivers · Isolation · Lot-Code QC</span>
+      </div>
+      <h1>Industrial Inverter &amp; Power BOM Second-Source Guide: Gate Drivers, Digital Isolators &amp; Lot-Code QC</h1>
+      <p class="guide-hero-lead">How hardware engineering and procurement teams qualify drop-in and functional second sources for high-power inverters, UPS, and PLC control boards — covering IR2110/IR2136 gate drivers, ADuM1400/1401/1402 &amp; ADM2682/ADM3053 isolators, harsh-environment passives, open PDF datasheets, and incoming Lot-Code verification.</p>
+      <div class="guide-meta-row"><span class="guide-meta-pill">IR2110 / IR2136 Drivers</span><span class="guide-meta-pill">ADuM / ADM Isolators</span><span class="guide-meta-pill">No-Login PDF Datasheets</span><span class="guide-meta-pill">Lot-Code Incoming QC</span></div>
+    </div>
+  </header>
+
+  <main class="guide-article-wrap">
+    <h2>The Real Bottleneck in Second-Source BOM Qualification</h2>
+    <p>For industrial OEMs building motor drives, UPS cabinets, rectifiers, and substation PLCs, finding an alternate part number is rarely the slowest step. Qualification stalls because engineers cannot download clean English datasheets without creating broker accounts, cannot confirm creepage/pinout compatibility quickly, and hesitate to risk mixed-lot or remarked spot-market stock on high-voltage power stages.</p>
+    <p>Korevix addresses all three bottlenecks directly across <strong>1,342 industrial series</strong>: every series links directly to an open PDF datasheet, supports small-batch bench sample kits (2–10 pcs for ICs/modules; 10–100 pcs for passives), and ships from vetted upstream lines with full Lot-Code traceability and outgoing visual/electrical verification.</p>
+
+    <h2>Core Inverter, UPS &amp; PLC Second-Source Cross-Reference Matrix</h2>
+    <p>Below are the highest-priority active and passive lines frequently single-sourced on industrial power conversion and control boards, each linked to its open technical datasheet:</p>
+    <div class="guide-table-wrap">
+      <table class="guide-table">
+        <thead>
+          <tr>
+            <th>Korevix Series</th>
+            <th>Function / Series</th>
+            <th>Western Benchmark</th>
+            <th>Temp Range</th>
+            <th>Datasheet</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="guide-pn">KRV-PWR-248</td>
+            <td>Single-Phase Half-Bridge Gate Driver IC</td>
+            <td>Infineon IR2110</td>
+            <td>-40°C ~ +125°C</td>
+            <td><a href="../datasheets/KRV-PWR-248.pdf" target="_blank" rel="noopener" onclick="if(window.ym)ym(115817606,'reachGoal','datasheet_download',{partNumber:'KRV-PWR-248',source:'guide'});">PDF →</a></td>
+          </tr>
+          <tr>
+            <td class="guide-pn">KRV-PWR-251</td>
+            <td>3-Phase Inverter / Motor Gate Driver IC</td>
+            <td>Infineon IR2136</td>
+            <td>-40°C ~ +125°C</td>
+            <td><a href="../datasheets/KRV-PWR-251.pdf" target="_blank" rel="noopener" onclick="if(window.ym)ym(115817606,'reachGoal','datasheet_download',{partNumber:'KRV-PWR-251',source:'guide'});">PDF →</a></td>
+          </tr>
+          <tr>
+            <td class="guide-pn">KRV-PWR-235</td>
+            <td>Industrial SiC Power Bridge / Half-Bridge Module</td>
+            <td>Industrial SiC Power Bridge Class</td>
+            <td>-40°C ~ +125°C</td>
+            <td><a href="../datasheets/KRV-PWR-235.pdf" target="_blank" rel="noopener" onclick="if(window.ym)ym(115817606,'reachGoal','datasheet_download',{partNumber:'KRV-PWR-235',source:'guide'});">PDF →</a></td>
+          </tr>
+          <tr>
+            <td class="guide-pn">KRV-IC-126–128</td>
+            <td>Reinforced Multi-Channel Digital Isolator IC</td>
+            <td>ADI ADuM1400 / ADuM1401 / ADuM1402</td>
+            <td>-40°C ~ +125°C</td>
+            <td><a href="../datasheets/KRV-IC-126.pdf" target="_blank" rel="noopener" onclick="if(window.ym)ym(115817606,'reachGoal','datasheet_download',{partNumber:'KRV-IC-126',source:'guide'});">126</a> · <a href="../datasheets/KRV-IC-127.pdf" target="_blank" rel="noopener" onclick="if(window.ym)ym(115817606,'reachGoal','datasheet_download',{partNumber:'KRV-IC-127',source:'guide'});">127</a> · <a href="../datasheets/KRV-IC-128.pdf" target="_blank" rel="noopener" onclick="if(window.ym)ym(115817606,'reachGoal','datasheet_download',{partNumber:'KRV-IC-128',source:'guide'});">128</a></td>
+          </tr>
+          <tr>
+            <td class="guide-pn">KRV-IC-119 / 120</td>
+            <td>Isolated RS-232 &amp; RS-485 Transceiver IC</td>
+            <td>ADI ADM3251E / ADM2682</td>
+            <td>-40°C ~ +105°C</td>
+            <td><a href="../datasheets/KRV-IC-119.pdf" target="_blank" rel="noopener" onclick="if(window.ym)ym(115817606,'reachGoal','datasheet_download',{partNumber:'KRV-IC-119',source:'guide'});">119</a> · <a href="../datasheets/KRV-IC-120.pdf" target="_blank" rel="noopener" onclick="if(window.ym)ym(115817606,'reachGoal','datasheet_download',{partNumber:'KRV-IC-120',source:'guide'});">120</a></td>
+          </tr>
+          <tr>
+            <td class="guide-pn">KRV-IC-122</td>
+            <td>Isolated CAN Bus Transceiver IC</td>
+            <td>ADI ADM3053</td>
+            <td>-40°C ~ +105°C</td>
+            <td><a href="../datasheets/KRV-IC-122.pdf" target="_blank" rel="noopener" onclick="if(window.ym)ym(115817606,'reachGoal','datasheet_download',{partNumber:'KRV-IC-122',source:'guide'});">PDF →</a></td>
+          </tr>
+          <tr>
+            <td class="guide-pn">KRV-RES-021</td>
+            <td>Anti-Sulfur SMD Film Resistor (Harsh Environments)</td>
+            <td>Vishay RCA e3 / CRCW-AS</td>
+            <td>-55°C ~ +155°C</td>
+            <td><a href="../datasheets/KRV-RES-021.pdf" target="_blank" rel="noopener" onclick="if(window.ym)ym(115817606,'reachGoal','datasheet_download',{partNumber:'KRV-RES-021',source:'guide'});">PDF →</a></td>
+          </tr>
+          <tr>
+            <td class="guide-pn">KRV-RES-090</td>
+            <td>Metal-Alloy Ultra-Low-Ohmic Current-Sense Shunt</td>
+            <td>Vishay WSLP / ISA</td>
+            <td>-55°C ~ +155°C</td>
+            <td><a href="../datasheets/KRV-RES-090.pdf" target="_blank" rel="noopener" onclick="if(window.ym)ym(115817606,'reachGoal','datasheet_download',{partNumber:'KRV-RES-090',source:'guide'});">PDF →</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>4-Step Engineering &amp; Procurement Qualification Protocol</h2>
+    <p>Follow a structured qualification workflow to approve second-source components cleanly without delaying active factory builds:</p>
+    <ul>
+      <li><strong>Step 1 — Open PDF &amp; Pinout Audit:</strong> Download the datasheet directly to verify package dimensions, isolation creepage/clearance, CMTI, UVLO thresholds, and operating temperature limits.</li>
+      <li><strong>Step 2 — Bench Validation Sample Kit:</strong> Order 2–10 pcs of active ICs/modules or 10–100 pcs of precision passives to validate switching waveforms, dead-time behavior, and thermal rise under worst-case load.</li>
+      <li><strong>Step 3 — Lot-Code &amp; Incoming QC Verification:</strong> Require single-lot packaging, consistent laser marking and lead coplanarity inspection, electrical sampling checks, and vacuum moisture-barrier bags (MBB) with humidity indicator cards (HIC).</li>
+      <li><strong>Step 4 — Parallel Dual-Source Buffer:</strong> Once qualified on your approved vendor list (AVL), maintain a 20–30% rolling allocation so single-brand allocation spikes never halt final assembly.</li>
+    </ul>
+
+    <section class="guide-cta-box">
+      <h3>Qualifying Second Sources on an Inverter, UPS or PLC BOM?</h3>
+      <p>Send 3–10 line items (Excel, PDF, or plain text) to sales@korevixic.com — we reply within 24 hours with a clean cross-reference sheet, direct PDFs, and bench sample lead times.</p>
+      <div class="guide-cta-actions">
+        <a href="mailto:sales@korevixic.com?subject=Korevix%20BOM%20Second-Source%20Review%20—%20Drivers%20%26%20Isolators" class="btn-hook-gold" onclick="if(window.ym)ym(115817606,'reachGoal','open_mailto',{source:'guide'});">Send 3–10 BOM Lines for 24h Match</a>
+        <a href="https://wa.me/8613522942258" target="_blank" rel="noopener" class="btn-sm-wa" style="padding:11px 18px;font-size:0.9rem;border-radius:8px;" onclick="if(window.ym)ym(115817606,'reachGoal','open_whatsapp',{source:'guide'});">WhatsApp: +86 135 2294 2258</a>
+        <a href="../catalog.html?cat=power_ic" class="btn-guide-ghost">Browse All 694 Power &amp; IC Series →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Korevix supplies industrial electronic components strictly for civilian heavy-industry infrastructure, power grids, instrumentation, and commercial EMS manufacturing.</p>
+      <p class="footer-privacy">Privacy &amp; Analytics Notice: This portal uses anonymous traffic statistics (Yandex.Metrika) solely to improve usability; no personal data is stored without your direct RFQ email or message.</p>
+      <div class="footer-bottom">
+        <span>© 2026 Korevix Industrial Components · sales@korevixic.com · WhatsApp: +86 135 2294 2258</span>
+        <a href="../ru/guides/industrial-power-second-source-bom-qualification-guide.html" class="footer-lang-link">Русская версия (/ru/)</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

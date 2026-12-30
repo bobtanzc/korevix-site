@@ -42,7 +42,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://korevixic.com/guides/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://korevixic.com/ru/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://korevixic.com/guides/" />
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -51,7 +51,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://korevixic.com/guides/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://korevixic.com/ru/guides/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://korevixic.com/guides/" />
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -144,5 +144,41 @@
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://korevixic.com/guides/uhv-ceramic-125c-industrial-aluminum-capacitor-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://korevixic.com/guides/uhv-ceramic-125c-industrial-aluminum-capacitor-guide.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://korevixic.com/ru/guides/uhv-ceramic-125c-industrial-aluminum-capacitor-guide.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://korevixic.com/guides/uhv-ceramic-125c-industrial-aluminum-capacitor-guide.html" />
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://korevixic.com/ru/guides/uhv-ceramic-125c-industrial-aluminum-capacitor-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://korevixic.com/guides/uhv-ceramic-125c-industrial-aluminum-capacitor-guide.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://korevixic.com/ru/guides/uhv-ceramic-125c-industrial-aluminum-capacitor-guide.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://korevixic.com/guides/uhv-ceramic-125c-industrial-aluminum-capacitor-guide.html" />
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://korevixic.com/guides/industrial-power-second-source-bom-qualification-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://korevixic.com/guides/industrial-power-second-source-bom-qualification-guide.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://korevixic.com/ru/guides/industrial-power-second-source-bom-qualification-guide.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://korevixic.com/guides/industrial-power-second-source-bom-qualification-guide.html" />
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://korevixic.com/ru/guides/industrial-power-second-source-bom-qualification-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://korevixic.com/guides/industrial-power-second-source-bom-qualification-guide.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://korevixic.com/ru/guides/industrial-power-second-source-bom-qualification-guide.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://korevixic.com/guides/industrial-power-second-source-bom-qualification-guide.html" />
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
   </url>
 </urlset>
